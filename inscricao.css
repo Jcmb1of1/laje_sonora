@@ -185,3 +185,42 @@ h1, h2, h3{
     align-items: center;
     gap: 8px;
 }
+
+.formulario label, legend{
+    font-weight: 700;
+}
+
+.formulario fieldset{
+    border: none;
+}
+
+.formulario input[type="text"], input[type="email"], input[type="tel"], input[type="date"], select, textarea{
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid var(--tinta);
+    background: var(--concreto);
+    font-family: var(--fonte-texto);
+    font-size: 17px;
+    color: var(--tinta);
+}
+
+.formulario input:focus, select:focus, textarea:focus{
+    outline: 3px solid var(--caixa-dagua);
+    outline-offset: 2px;
+    background: var(--branco);
+}
+
+.formulario textarea{
+    height: 140px;
+    resize: vertical;
+}
+
+.formulario .opcao label{
+    font-weight: 600;
+}
+
+.formulario input[type='radio'], input[type='checkbox']{
+    width: 20px;
+    height: 20px;
+    accent-color: var(--caixa-dagua);
+}
